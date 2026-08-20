@@ -1,1 +1,0 @@
-[Looking back at high school?](https://github.com/xiaoshi2024/mcaromanticexpansion-template-1.21.1/wiki/Love-Letter-System-Guide)
